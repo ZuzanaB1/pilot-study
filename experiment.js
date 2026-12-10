@@ -6,7 +6,7 @@
 // ---- Nastavení před spuštěním ---------------------------------------
 // 1) ID nového experimentu z DataPipe (12 znaků). Dokud tu je "DOPLNIT",
 //    dotazník se v ostrém režimu nespustí (testovací režim ?test=1 funguje).
-const DATAPIPE_EXPERIMENT_ID = "DOPLNIT";
+const DATAPIPE_EXPERIMENT_ID = "EidsgcK2eGGL";
 // 2) Verze dotazníku – zapisuje se do každého řádku dat. Při každé změně
 //    znění, stimulů nebo logiky ji změňte (a stejně ve validátoru).
 const STUDY_VERSION = "pilot-2026-12-10-v1";
