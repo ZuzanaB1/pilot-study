@@ -489,8 +489,8 @@ const suspicion = {
 const checks = {
   type: jsPsychSurveyHtmlForm,
   html: () => `<div class="card wide">
+  <p class="instruction">Níže je znovu zobrazen příspěvek z předchozí části, odpovězte prosím na následující otázky.</p>
     ${stimulusFigure(stim)}
-    <p class="instruction">Níže je znovu zobrazen příspěvek z předchozí části, odpovězte prosím na následující otázky.</p>
     ${block("mc", "group", `
       <p class="q-title">Do jaké míry podle vás příspěvek zdůrazňoval následující prvky?</p>
       ${statementRow("mc_open", "Nové nápady, změnu a hledání nových řešení.", "Vůbec ne", "Velmi silně")}
