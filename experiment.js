@@ -491,11 +491,11 @@ const checks = {
   html: () => `<div class="card wide">
   <p class="instruction">Níže je znovu zobrazen příspěvek z předchozí části, odpovězte prosím na následující otázky.</p>
     ${stimulusFigure(stim)}
-    ${block("mc", "group", `
-      <p class="q-title">Do jaké míry podle vás příspěvek zdůrazňoval následující prvky?</p>
-      ${statementRow("mc_open", "Nové nápady, změnu a hledání nových řešení.", "Vůbec ne", "Velmi silně")}
-      ${statementRow("mc_consc", "Odpovědnost, plánování a důsledné plnění úkolů.", "Vůbec ne", "Velmi silně")}
-      ${statementRow("mc_neuro", "Možná rizika, nejistotu a potřebu bezpečí a stability.", "Vůbec ne", "Velmi silně")}`)}
+       ${block("mc", "group", `
+      <p class="q-title">Do jaké míry souhlasíte s následujícími výroky?</p>
+      ${statementRow("mc_open", "Příspěvek zdůrazňuje nové nápady, změnu a hledání nových řešení.", "Zcela nesouhlasím", "Zcela souhlasím")}
+      ${statementRow("mc_consc", "Příspěvek zdůrazňuje plánování, systematický přístup a důslednost.", "Zcela nesouhlasím", "Zcela souhlasím")}
+      ${statementRow("mc_neuro", "Příspěvek zdůrazňuje možná rizika, nejistotu a potřebu bezpečí.", "Zcela nesouhlasím", "Zcela souhlasím")}`)}
     ${block("realism", "radio", `
       <p class="q-title">Do jaké míry na vás zobrazený příspěvek působil realisticky, tedy jako sdělení, které by český politický kandidát skutečně mohl zveřejnit na sociálních sítích?</p>
       ${scale("realism", 1, 7, "Vůbec nepůsobil realisticky", "Působil zcela realisticky")}`)}
