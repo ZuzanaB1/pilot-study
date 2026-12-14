@@ -336,24 +336,24 @@ const demographics = {
 // ---- 3. Test osobnosti (BFI-2-S, 18 položek) ------------------------------
 // Pořadí pevné, odpovědi 1–5 bez reverzního skórování.
 const BFI = () => [
-  G("Má sklon být chaotický/á.", "Má sklon být chaotický.", "Má sklon být chaotická."),
+  "Má sklon být chaotický.",
   "Si hodně dělá starosti.",
-  G("Je fascinován/a uměním, hudbou a literaturou.", "Je fascinován uměním, hudbou a literaturou.", "Je fascinována uměním, hudbou a literaturou."),
+  "Je fascinován uměním, hudbou a literaturou.",
   "Má obtíže začít s úkoly.",
-  G("Má sklon bývat skleslý/á, v depresi.", "Má sklon bývat skleslý, v depresi.", "Má sklon bývat skleslá, v depresi."),
+  "Má sklon bývat skleslý, v depresi.",
   "Se příliš nezajímá o abstraktní myšlenky.",
-  G("Je důvěryhodný/á, vždy se na něj/ni dá spolehnout.", "Je důvěryhodný, vždy se na něj dá spolehnout.", "Je důvěryhodná, vždy se na ni dá spolehnout."),
-  G("Je emočně vyrovnaný/á, jen tak něco ho/ji nerozhodí.", "Je emočně vyrovnaný, jen tak něco ho nerozhodí.", "Je emočně vyrovnaná, jen tak něco ji nerozhodí."),
+  "Je důvěryhodný, vždy se na něj dá spolehnout.",
+  "Je emočně vyrovnaný, jen tak něco ho nerozhodí.",
   "Je originální, přichází s novými nápady.",
   "Udržuje věci úhledné a uspořádané.",
-  G("Je uvolněný/á, dobře zvládá stres.", "Je uvolněný, dobře zvládá stres.", "Je uvolněná, dobře zvládá stres."),
+  "Je uvolněný, dobře zvládá stres.",
   "Se o umění příliš nezajímá.",
-  G("Je vytrvalý/á, pracuje, dokud úkol nedokončí.", "Je vytrvalý, pracuje, dokud úkol nedokončí.", "Je vytrvalá, pracuje, dokud úkol nedokončí."),
-  G("Se cítí sebejistě, je sám/sama se sebou spokojen/a.", "Se cítí sebejistě, je sám se sebou spokojen.", "Se cítí sebejistě, je sama se sebou spokojena."),
-  G("Je přemýšlivý/á, nad věcmi uvažuje do hloubky.", "Je přemýšlivý, nad věcmi uvažuje do hloubky.", "Je přemýšlivá, nad věcmi uvažuje do hloubky."),
-  G("Bývá poněkud ledabylý/á.", "Bývá poněkud ledabylý.", "Bývá poněkud ledabylá."),
+  "Je vytrvalý, pracuje, dokud úkol nedokončí.",
+  "Se cítí sebejistě, je sám se sebou spokojen.",
+  "Je přemýšlivý, nad věcmi uvažuje do hloubky.",
+  "Bývá poněkud ledabylý.",
   "Je emočně impulzivní, snadno se nechá vyvést z míry.",
-  G("Není příliš tvořivý/á.", "Není příliš tvořivý.", "Není příliš tvořivá.")
+  "Není příliš tvořivý."
 ];
 const BFI_LABELS = ["Zcela nesouhlasím", "Spíše nesouhlasím", "Ani nesouhlasím, ani souhlasím", "Spíše souhlasím", "Zcela souhlasím"];
 const bfiName = i => `bfi${String(i + 1).padStart(2, "0")}`;
@@ -365,10 +365,10 @@ const personality = {
     ${block("bfi", "group", `
       <div class="matrix" style="--cols:5">
         <div class="matrix-head" aria-hidden="true">
-          <span class="matrix-corner">Jsem někdo, kdo:</span>
+          <span class="matrix-corner">Považuji se za někoho, kdo:</span>
           ${BFI_LABELS.map((l, i) => `<span class="matrix-col"><span class="num">${i + 1}</span>${l}</span>`).join("")}
         </div>
-        <p class="matrix-lead">Jsem někdo, kdo:</p>
+        <p class="matrix-lead">Považuji se za někoho, kdo:</p>
         <ol class="matrix-legend">${BFI_LABELS.map((l, i) => `<li><b>${i + 1}</b> = ${l}</li>`).join("")}</ol>
         ${BFI().map((text, i) => `
           <div class="matrix-row" data-row="${bfiName(i)}">
